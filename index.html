@@ -2,10 +2,110 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>My Personal Site</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad | Personal Website</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
-  <!-- Add your HTML content here -->
+  <!-- These links help visitors move to each section of the page. -->
+  <nav class="navigation" aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certification</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- This is the main introduction at the top of the page. -->
+  <header class="hero" id="home">
+    <img class="profile-picture" src="img/IMG_3785.png" alt="A clear portrait of Muhammad">
+    <p class="eyebrow">Welcome to my website</p>
+    <h1>Muhammad</h1>
+    <p class="intro">Programmer, student, and creator of exciting websites.</p>
+  </header>
+
+  <!-- This section introduces me and my interests. -->
+  <main>
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <p class="section-label">Get to know me</p>
+      <h2 id="about-heading">About Me</h2>
+      <p>
+        Hello, this is Muhammad. I am currently pursuing my bachelor's degree
+        from George Mason University and expect to graduate in 2028. I
+        completed my associate's degree from Northern Virginia Community
+        College in 2026.
+      </p>
+      <p>
+        I am an enthusiastic programmer who likes to experiment with websites
+        and create exciting digital experiences. Outside of my studies, I like
+        to go to the gym.
+      </p>
+    </section>
+
+    <!-- This section lists the programming languages and technologies I use. -->
+    <section class="skills" id="skills" aria-labelledby="skills-heading">
+      <p class="section-label">What I work with</p>
+      <h2 id="skills-heading">My Skills</h2>
+      <p class="skill"><i class="fa-brands fa-java" aria-hidden="true"></i> Java</p>
+      <p class="skill"><i class="fa-brands fa-python" aria-hidden="true"></i> Python</p>
+      <p class="skill"><i class="fa-brands fa-html5" aria-hidden="true"></i> HTML</p>
+      <p class="skill"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i> CSS</p>
+      <p class="skill"><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript</p>
+      <p class="skill"><i class="fa-solid fa-database" aria-hidden="true"></i> SQL</p>
+    </section>
+
+    <!-- This section showcases projects I have completed. -->
+    <section class="projects" id="projects" aria-labelledby="projects-heading">
+      <p class="section-label">Things I have built</p>
+      <h2 id="projects-heading">My Projects</h2>
+
+      <article class="project">
+        <h3>Stock Transaction System <span>(Java)</span></h3>
+        <a href="https://github.com/MuhammadNaseem18/Data-Structure/tree/main/Mod1PA-MNaseem/module5prob4" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </article>
+
+      <article class="project">
+        <h3>Stock Transaction System <span>(Java)</span></h3>
+        <a href="https://github.com/MuhammadNaseem18/Data-Structure/tree/main/Mod1PA-MNaseem/module5prob4" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </article>
+
+      <article class="project">
+        <h3>Employee Analytics Dashboard <span>(SQL)</span></h3>
+        <a href="https://github.com/MuhammadNaseem18/employee-analytics-dashboard" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </article>
+
+      <article class="project">
+        <h3>Shopping List and Score Analysis Applications <span>(Java)</span></h3>
+        <a href="https://github.com/MuhammadNaseem18/Data-Structure/tree/main/Mod1PA-MNaseem/module4prob1" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </article>
+    </section>
+
+    <!-- This section lists my certifications and professional learning. -->
+    <section class="certifications" id="certifications" aria-labelledby="certifications-heading">
+      <p class="section-label">Learning and experience</p>
+      <h2 id="certifications-heading">Certifications</h2>
+      <ul>
+        <li>
+          <strong>Software Engineering Simulator</strong>, Electronic Arts (EA Sports)
+          via Forage <span>(January 2026)</span>
+          <p>Authored a formal feature proposal for EA Sports College Football with comprehensive design documentation; identified and documented a performance bottleneck in the game loop.</p>
+        </li>
+        <li>
+          <strong>Intro to Machine Learning</strong>, Kaggle <span>(2026)</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- This footer gives visitors simple ways to connect with me. -->
+  <footer class="contact-footer" id="contact">
+    <h2>I am excited to connect</h2>
+    <p>
+      <a href="https://linkedin.com/in/muhammadnaseem18" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:hadinaseem18@icloud.com">hadinaseem18@icloud.com</a>
+    </p>
+  </footer>
 </body>
 </html>
