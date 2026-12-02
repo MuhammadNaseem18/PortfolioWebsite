@@ -45,18 +45,6 @@ body {
 	background-size: cover;
 }
 
-/* Turn the square portrait into a round profile picture. */
-.profile-picture {
-	display: block;
-	width: 190px;
-	height: 190px;
-	margin: 0 auto 24px;
-	object-fit: cover;
-	border: 7px solid white;
-	border-radius: 50%;
-	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
-}
-
 .eyebrow,
 .section-label {
 	margin: 0 0 8px;
@@ -352,11 +340,6 @@ h2 {
 	.featured-project-card {
 		width: 46%;
 		margin: 1.5%;
-	}
-
-	.profile-picture {
-		width: 140px;
-		height: 140px;
 	}
 
 	.certifications ul {
