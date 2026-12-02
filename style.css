@@ -1,3 +1,7 @@
+* {
+	box-sizing: border-box;
+}
+
 /* Give the page a clean background and comfortable spacing. */
 body {
 	margin: 0;
@@ -102,6 +106,7 @@ h2 {
 /* Display each skill as a simple, easy-to-read label. */
 .skills {
 	max-width: 680px;
+	width: calc(100% - 32px);
 	margin: 0 auto 64px;
 	padding: 32px 24px;
 	text-align: center;
@@ -128,6 +133,7 @@ h2 {
 /* Style each project as a clear item with its own GitHub link. */
 .projects {
 	max-width: 680px;
+	width: calc(100% - 32px);
 	margin: 0 auto 64px;
 	padding: 32px 24px;
 	background: white;
@@ -153,6 +159,7 @@ h2 {
 	color: #17202a;
 	font-family: Arial, sans-serif;
 	font-size: 1.05rem;
+	overflow-wrap: anywhere;
 }
 
 .project h3 span {
@@ -166,9 +173,77 @@ h2 {
 	font-weight: bold;
 }
 
+/* Show featured projects in simple cards that wrap onto new rows. */
+.featured-projects {
+	max-width: 1000px;
+	width: calc(100% - 32px);
+	margin: 0 auto 64px;
+	padding: 32px 24px;
+	background: white;
+	border-top: 4px solid #27736b;
+}
+
+.featured-projects h2,
+.featured-projects .section-label {
+	text-align: center;
+}
+
+.featured-project-card {
+	display: inline-block;
+	width: 30%;
+	margin: 1%;
+	padding: 16px;
+	vertical-align: top;
+	border: 1px solid #d8e5e1;
+}
+
+.featured-project-image {
+	height: 160px;
+	margin-bottom: 16px;
+	padding: 64px 8px;
+	color: #27736b;
+	text-align: center;
+	background: #e5efeb;
+	font-family: Arial, sans-serif;
+	font-size: 0.9rem;
+	line-height: 32px;
+	overflow-wrap: anywhere;
+}
+
+.featured-project-card h3 {
+	margin: 0 0 8px;
+	color: #17202a;
+	font-family: Arial, sans-serif;
+	font-size: 1.05rem;
+	overflow-wrap: anywhere;
+}
+
+.featured-project-card p {
+	margin: 0 0 12px;
+}
+
+.featured-project-card a {
+	display: inline-block;
+	padding: 6px 10px;
+	color: white;
+	background: #27736b;
+	border-radius: 4px;
+	font-family: Arial, sans-serif;
+	font-size: 0.9rem;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+.featured-project-card a:hover,
+.featured-project-card a:focus {
+	background: #1f5c58;
+	text-decoration: underline;
+}
+
 /* Keep certification details organized and easy to read. */
 .certifications {
 	max-width: 680px;
+	width: calc(100% - 32px);
 	margin: 0 auto 64px;
 	padding: 32px 24px;
 	background: white;
@@ -227,23 +302,71 @@ h2 {
 .contact-footer a {
 	display: inline-block;
 	margin: 0 8px;
+	max-width: 100%;
 	color: #b9e2d5;
 	font-family: Arial, sans-serif;
 	font-size: 0.85rem;
 	font-weight: bold;
+	overflow-wrap: anywhere;
 }
 
 @media (max-width: 600px) {
+	.navigation {
+		padding: 10px 8px;
+	}
+
+	.navigation a {
+		margin: 4px 6px;
+		font-size: 0.85rem;
+	}
+
 	.hero {
-		padding-top: 40px;
+		padding: 40px 16px;
 	}
 
 	h1 {
-		font-size: 2.4rem;
+		font-size: 2.25rem;
+	}
+
+	h2 {
+		font-size: 1.8rem;
+	}
+
+	.intro {
+		font-size: 1rem;
+	}
+
+	.about {
+		margin: 40px auto;
+		padding: 0 20px;
+	}
+
+	.skills,
+	.projects,
+	.featured-projects,
+	.certifications {
+		margin-bottom: 40px;
+		padding: 24px 18px;
+	}
+
+	.featured-project-card {
+		width: 46%;
+		margin: 1.5%;
 	}
 
 	.profile-picture {
-		width: 160px;
-		height: 160px;
+		width: 140px;
+		height: 140px;
+	}
+
+	.certifications ul {
+		padding-left: 20px;
+	}
+}
+
+@media (max-width: 400px) {
+	.featured-project-card {
+		width: 96%;
+		margin: 2%;
 	}
 }
